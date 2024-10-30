@@ -45,6 +45,13 @@ Función Lambda: Se usa comúnmente en situaciones más simples y directas, dond
 
 En resumen, tanto las funciones anónimas como las lambdas en Scala son funciones sin nombre que se pueden utilizar como expresiones. La diferencia clave radica más en la forma en que se presentan y en el contexto en que se utilizan, pero funcionalmente son muy similares. En tus ejemplos, la función que se define con val suma: (Int, Int) => Int = ... se considera una función anónima y la que se define simplemente como val sum = (a: Int, b: Int) => ... se considera una lambda, aunque ambas están haciendo lo mismo.
 
+##FUNCION CON NOMBRE Y ANONIMA 
+
+
+
+Función con Nombre: Definida con def, tiene un nombre explícito, es fácil de reutilizar y entender.
+Función Sin Nombre: Definida como una función anónima o lambda, se asigna a una variable y puede ser menos legible, pero es útil para definir funciones rápidas o temporales sin necesidad de un nombre formal.
+Ambos tipos de funciones tienen su lugar en la programación y se utilizan según las necesidades específicas del código.
 
 bibliografia 
 https://campusempresa.com/mod/scala/02-05-anonymous-functions
