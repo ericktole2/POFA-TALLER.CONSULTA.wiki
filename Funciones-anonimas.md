@@ -49,6 +49,7 @@ En resumen, tanto las funciones anónimas como las lambdas en Scala son funcione
 ## FUNCION CON NOMBRE Y ANONIMA 
 
 Función con Nombre: Definida con def, tiene un nombre explícito, es fácil de reutilizar y entender.
+
 Función Sin Nombre: Definida como una función anónima o lambda, se asigna a una variable y puede ser menos legible, pero es útil para definir funciones rápidas o temporales sin necesidad de un nombre formal.
 Ambos tipos de funciones tienen su lugar en la programación y se utilizan según las necesidades específicas del código.
 
